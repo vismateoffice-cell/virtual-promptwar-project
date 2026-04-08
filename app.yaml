@@ -1,0 +1,13 @@
+runtime: nodejs18
+service: default
+
+handlers:
+  - url: /assets
+    static_dir: dist/assets
+
+  - url: /.*
+    script: auto
+    secure: always
+
+env_variables:
+  NODE_ENV: "production"

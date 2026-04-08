@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ICC World Cup 2026 Ticketing Platform. Secure your seat at VPW Stadium, Mumbai with our premium booking experience." />
+    <meta property="og:title" content="VPW Stadium — ICC World Cup 2026 Ticketing" />
+    <meta property="og:description" content="Premium cricket stadium ticketing platform. Pick your seat, get your pass instantly." />
+    <title>VPW Stadium — ICC World Cup 2026 Ticketing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/css/design-system.css" />
+  </head>
+  <body>
+    <!-- Main Content Containers -->
+    <div id="landing-screen"></div>
+
+    <!-- Modals & Overlays (Rendered via JS) -->
+    <div id="auth-modal-root"></div>
+    <div id="seat-selector-root"></div>
+    <div id="ticket-modal-root"></div>
+    <div id="admin-panel-root"></div>
+
+    <!-- HUD (Simplified Header for Authenticated States) -->
+    <div id="hud" class="hud hidden">
+      <div class="hud-left">
+        <div class="hud-logo">🏏 VPW Stadium</div>
+      </div>
+      <div class="hud-right">
+        <button id="hud-tickets-btn" class="hud-btn">My Tickets</button>
+        <button id="hud-admin-btn" class="hud-btn hud-btn-admin hidden">⚙️ Admin</button>
+        <div id="hud-user-info" class="hud-user hidden">
+          <span id="hud-user-avatar" class="hud-avatar"></span>
+          <span id="hud-user-name" class="hud-username"></span>
+          <button id="hud-signout-btn" class="hud-btn">Sign Out</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Global Components -->
+    <div id="toast-container" class="toast-container"></div>
+    <div id="loading-overlay" class="loading-overlay"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
